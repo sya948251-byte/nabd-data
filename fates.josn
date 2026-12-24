@@ -1,193 +1,91 @@
 {
-  "lastUpdated": "1:37 م",
-  "electricityStatus": true,
-  "announcement": {
-    "active": true,
-    "id": "notice_1798021876696",
-    "title": "تنويه هام",
-    "message": "اللَّهُمَّ لَا سَهْلَ إِلَّا مَا جَعَلْتَهُ سَهْلًا، وَأَنْتَ تَجْعَلُ الْحَزْنَ إِذَا شِئْتَ سَهْلًا",
-    "duration": 3
+  "lastUpdated": "11:44",
+  "sectionUpdates": {
+    "rates": "11:44",
+    "fuel": "11:44",
+    "weather": "11:44",
+    "pharmacy": "11:44",
+    "water": "11:44",
+    "prayer": "11:44"
   },
-  "sectionUpdated": {
-    "rates": "1:37 م",
-    "fuel": "1:37 م",
-    "weather": "1:37 م",
-    "pharmacy": "1:37 م",
-    "water": "1:37 م",
-    "prayer": "1:37 م",
-    "note": "1:37 م"
-  },
-  "downloadUrl": "https://example.com",
-  "note": {
-    "enabled": true,
-    "label": "همسة اليوم",
-    "text": "مرحباً بكم في نبض كفر تخاريم — الأسعار والخدمات محدثة يومياً."
-  },
+  "electricityEnabled": true,
   "rates": {
     "usd_syp": {
-      "buy": 14750,
-      "sell": 14950
+      "buy": 11500,
+      "sell": 11700
     },
     "try_syp": {
-      "buy": 425,
-      "sell": 435
+      "buy": 325,
+      "sell": 335
     },
     "usd_try": {
-      "buy": 34.4,
-      "sell": 34.75
+      "buy": 35.2,
+      "sell": 35.8
     }
   },
   "fuel": {
     "petrol": {
-      "price": 1250,
+      "price": 11500,
       "currency": "SYP"
     },
     "diesel": {
-      "price": 1180,
+      "price": 9800,
       "currency": "SYP"
     },
     "gas": {
-      "price": 18500,
+      "price": 135000,
       "currency": "SYP"
     }
   },
   "weather": {
-    "date": "2026-12-23",
-    "condition": "sunny",
-    "current": 19,
-    "high": 20,
-    "low": 11,
-    "forecast": [
-      {
-        "date": "2026-12-24",
-        "condition": "rainy",
-        "high": 22,
-        "low": 11
-      },
-      {
-        "date": "2026-12-25",
-        "condition": "cloudy",
-        "high": 21,
-        "low": 10
-      },
-      {
-        "date": "2026-12-26",
-        "condition": "rainy",
-        "high": 19,
-        "low": 9
-      },
-      {
-        "date": "2026-12-27",
-        "condition": "cloudy",
-        "high": 20,
-        "low": 10
-      },
-      {
-        "date": "2026-12-28",
-        "condition": "sunny",
-        "high": 23,
-        "low": 12
-      }
-    ]
+    "temp": 22,
+    "condition": "windy",
+    "high": 26,
+    "low": 14
   },
   "pharmacy": {
-    "name": "صيدلية الشفاء المركزية",
-    "address": "الشارع الرئيسي - قرب الدوار",
-    "phone": "0933123456",
     "month": "2026-12",
-    "monthSchedule": {}
-  },
-  "water": {
-    "cycleStartDate": "2026-12-23",
-    "cycleDays": [
+    "schedule": [
       {
         "day": 1,
-        "areas": "مشفى الأطفال - حي البوابة"
+        "name": "صيدلية النور",
+        "phone": "+963 944 000 101",
+        "hours": "24 ساعة"
       },
       {
         "day": 2,
-        "areas": "الحارة الشمالية - شارع السوق"
+        "name": "صيدلية الشفاء",
+        "phone": "+963 944 000 102",
+        "hours": "24 ساعة"
       },
       {
         "day": 3,
-        "areas": "حي القلعة - الحارة الشرقية"
-      },
-      {
-        "day": 4,
-        "areas": "حي المدارس - دوار الزيتون"
-      },
-      {
-        "day": 5,
-        "areas": "طريق حارم - الحارة الغربية"
-      },
-      {
-        "day": 6,
-        "areas": "حي الصناعة - البساتين"
-      },
-      {
-        "day": 7,
-        "areas": "حي الجامع الكبير - الوسط"
-      },
-      {
-        "day": 8,
-        "areas": "طريق سلقين - الحي الجنوبي"
-      },
-      {
-        "day": 9,
-        "areas": "حي الشهداء - التل"
-      },
-      {
-        "day": 10,
-        "areas": "حي الأمل - الدوار الشرقي"
-      },
-      {
-        "day": 11,
-        "areas": "صيانة عامة ومراجعة الشبكة"
+        "name": "صيدلية الحياة",
+        "phone": "+963 944 000 103",
+        "hours": "24 ساعة"
       }
     ]
   },
-  "prayerTimes": {
-    "next": "auto",
-    "fajr": {
-      "time": "05:10",
-      "period": "ص",
-      "iqama": "05:30",
-      "iqamaPeriod": "ص"
-    },
-    "sunrise": {
-      "time": "06:35",
-      "period": "ص",
-      "iqama": "-",
-      "iqamaPeriod": "ص"
-    },
-    "dhuhr": {
-      "time": "11:45",
-      "period": "ص",
-      "iqama": "12:05",
-      "iqamaPeriod": "م"
-    },
-    "asr": {
-      "time": "02:30",
-      "period": "م",
-      "iqama": "02:45",
-      "iqamaPeriod": "م"
-    },
-    "maghrib": {
-      "time": "04:50",
-      "period": "م",
-      "iqama": "05:00",
-      "iqamaPeriod": "م"
-    },
-    "isha": {
-      "time": "06:12",
-      "period": "م",
-      "iqama": "06:30",
-      "iqamaPeriod": "م"
-    }
+  "water": {
+    "cycleStart": "2026-12-01",
+    "hours": "08:00 - 14:00"
   },
-  "notifications": {
-    "rates": true,
-    "fuel": true,
-    "weather": true
+  "prayer": {
+    "fajr": "05:15",
+    "sunrise": "06:40",
+    "dhuhr": "11:55",
+    "asr": "14:40",
+    "maghrib": "16:55",
+    "isha": "18:18"
+  },
+  "announcement": {
+    "enabled": true,
+    "label": "همسة اليوم",
+    "text": "أهلاً بكم في نبض كفرتخاريم — متابعة يومية موثوقة لأسعار الصرف والخدمات."
+  },
+  "fullNotice": {
+    "enabled": false,
+    "title": "",
+    "body": ""
   }
 }
