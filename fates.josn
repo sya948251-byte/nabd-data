@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "11:44",
+  "lastUpdated": "12:09",
   "sectionUpdates": {
-    "rates": "11:44",
-    "fuel": "11:44",
-    "weather": "11:44",
-    "pharmacy": "11:44",
-    "water": "11:44",
-    "prayer": "11:44"
+    "rates": "12:09",
+    "fuel": "12:09",
+    "weather": "12:09",
+    "pharmacy": "12:09",
+    "water": "12:09",
+    "prayer": "12:09"
   },
   "electricityEnabled": true,
   "rates": {
@@ -33,15 +33,15 @@
       "currency": "SYP"
     },
     "gas": {
-      "price": 13500,
+      "price": 135000,
       "currency": "SYP"
     }
   },
   "weather": {
     "temp": 22,
+    "condition": "cloudy",
     "high": 26,
-    "low": 14,
-    "condition": "windy"
+    "low": 14
   },
   "pharmacy": {
     "month": "2026-12",
