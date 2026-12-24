@@ -39,9 +39,9 @@
   },
   "weather": {
     "temp": 22,
-    "condition": "windy",
     "high": 26,
-    "low": 14
+    "low": 14,
+    "condition": "windy"
   },
   "pharmacy": {
     "month": "2026-12",
